@@ -17,6 +17,7 @@ app.use(express.urlencoded({ extended: false }))
 
 app.use('/api/plantas', require('./routes/plantasRoutes'))
 app.use('/api/mensajes', require('./routes/mensajesRoutes'))
+app.use('/api/usuarios', require('./routes/usuarioRoutes'));
 
 app.use(errorHandler)
 
