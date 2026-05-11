@@ -14,7 +14,7 @@ const verificarToken = (req, res, next) => {
 
         const token = authHeader.split(' ')[1];
 
-        const decoded = jwt.verify(token, 'secreto_super_seguro');
+        const decoded = jwt.verify(token, process.env.JWT_SECRET);
 
         req.usuario = decoded;
 

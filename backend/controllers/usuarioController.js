@@ -81,7 +81,7 @@ const loginUsuario = async (req, res) => {
                 id: usuario._id,
                 rol: usuario.rol
             },
-            'secreto_super_seguro',
+            process.env.JWT_SECRET,
             {
                 expiresIn: '1d'
             }
